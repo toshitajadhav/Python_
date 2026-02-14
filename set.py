@@ -1,0 +1,23 @@
+s={10,20,30,40,50,60,70,80,90,100}
+for i in s:
+    print(i)
+#l=[1,2,3,4,5]
+#s1=set(l)
+#print(s1)
+s.add(101)
+print(s)
+print(s.pop())
+print("*************************")
+s.remove(60)
+print(s)
+print("**************************")
+s.discard(10)
+print(s)
+s.clear()
+print(s)
+print(type(s))
+l1=[0,1]
+s.update(l1)
+print(s)
+lis=[1,2,3]
+print(set(lis))
